@@ -1,2 +1,2 @@
 Self-extract archive:
-http://rgho.st/8q88xHfC8
+http://rgho.st/6kF9PTmlD
