@@ -1,2 +1,2 @@
-Ссылка на инсталлятор:
+Installer:
 http://rgho.st/6tcqkBCsq
